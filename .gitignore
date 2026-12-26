@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.pdf
+out.txt
+.DS_Store
+Thumbs.db
